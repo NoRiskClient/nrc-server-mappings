@@ -1,0 +1,87 @@
+{
+  "server-address": [
+    "locogames.net",
+    "play.locogames.net"
+  ],
+  "pretty-name": "LocoGames",
+  "categorys": [
+    "MINIGAMES",
+    "PVP"
+  ],
+  "gamemodes": {
+    "maceroulette": {
+      "versions": "1.21.11+",
+      "name": "Mace Roulette",
+      "description": "Bis zu 25 Spieler auf einer Plattform im Void: Der Mace dreht sich wie ein Glücksrad, auf wen er zeigt, der ist dran."
+    },
+    "partygames": {
+      "versions": "1.21.11+",
+      "name": "Party-Games",
+      "description": "Kurze, lustige Spiele hintereinander, mit Freunden im eigenen Raum."
+    },
+    "verstecken": {
+      "versions": "1.21.11+",
+      "name": "Verstecken",
+      "description": "Prop Hunt: Verwandle dich in einen Block und versteck dich vor den Suchern."
+    },
+    "eisschollen": {
+      "versions": "1.21.11+",
+      "name": "Eisschollen",
+      "description": "Schmelzende Eisschollen auf einem See: Schubs die anderen mit Schneebällen und Fischen ins Wasser."
+    },
+    "turmchaos": {
+      "versions": "1.21.11+",
+      "name": "Turmchaos",
+      "description": "Jeder auf seiner Säule über dem Abgrund, alle paar Sekunden ein Zufallsitem. Wer fällt, ist raus."
+    },
+    "lawine": {
+      "versions": "1.21.11+",
+      "name": "Lawine",
+      "description": "Ein jede Runde neuer Schneeberg, unten donnert die Lawine los: Klettern, schubsen, und wer zuerst die Gipfelglocke läutet, gewinnt."
+    },
+    "wanted": {
+      "versions": "1.21.11+",
+      "name": "Wanted",
+      "description": "Banditen sehen in der Westernstadt aus wie Bürger und erledigen heimlich ihre Aufträge. Der Sheriff hat 6 Kugeln und muss sie entlarven."
+    },
+    "staffelbau": {
+      "versions": "1.21.11+",
+      "name": "Staffelbau",
+      "description": "Stille Post mit Parkours: Jeder baut ein Stück an den Parkour des anderen und muss es selbst schaffen."
+    },
+    "wardenhunt": {
+      "versions": "1.21.11+",
+      "name": "WardenHunt",
+      "description": "Ein Spieler ist der Warden und sieht nichts, hört aber jeden Schritt. Die anderen schleichen und überleben 4 Minuten."
+    },
+    "buildguesser": {
+      "versions": "1.21.11+",
+      "name": "Buildguesser",
+      "description": "Einer baut ein Wort, alle anderen raten im Chat. Jeder ist einmal Builder."
+    },
+    "riesenjagd": {
+      "versions": "1.21.11+",
+      "name": "Riesenjagd",
+      "description": "Ein Riese gegen viele Zwerge: Glocken läuten oder auf seinen Rücken klettern und den Schwachpunkt treffen."
+    },
+    "bodenlos": {
+      "versions": "1.21.11+",
+      "name": "Bodenlos",
+      "description": "Vier kurze Klassiker hintereinander, meist verschwindet der Boden unter den Füßen. Die meisten Punkte gewinnen."
+    }
+  },
+  "socials": {
+    "website": "https://locogames.net",
+    "store": "https://shop.locogames.net",
+    "discord": "https://discord.gg/locogames"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": [
+    "HITBOX",
+    "FREE_LOOK",
+    "REACH_DISPLAY"
+  ]
+}
