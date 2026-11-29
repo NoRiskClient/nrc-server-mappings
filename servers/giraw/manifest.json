@@ -1,7 +1,7 @@
 {
   "server-address": ["giraw.de"],
   "pretty-name": "Giraw.de",
-  "categorys": ["SURVIVAL", "ADVENTURE", "CUSTOM", "EVENTS"],
+  "categorys": ["SURVIVAL", "ADVENTURE", "CUSTOM", "VANILLA"],
   "gamemodes": {
     "survival": {
       "name": "Survival",
