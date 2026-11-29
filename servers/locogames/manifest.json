@@ -78,10 +78,5 @@
   "assets": {
     "icon": "./icon.png",
     "background": "./bg.png"
-  },
-  "disabled-modules": [
-    "HITBOX",
-    "FREE_LOOK",
-    "REACH_DISPLAY"
-  ]
+  }
 }
