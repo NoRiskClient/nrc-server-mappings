@@ -1,0 +1,23 @@
+{
+  "server-address": ["giraw.de"],
+  "pretty-name": "Giraw.de",
+  "categorys": ["SURVIVAL", "ADVENTURE", "CUSTOM", "EVENTS"],
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "versions": "26.3",
+      "description": "Bei Giraw erwarten dich regelmäßige Minecraft Events und eine Community, die das Erlebnis auf ein neues Level bringt."
+    }
+  },
+  "socials": {
+    "store": "https://giraw.tebex.store",
+    "website": "https://giraw.de",
+    "discord": "https://discord.gg/giraw",
+    "tiktok": "https://tiktok.com/@giraffentwins",
+    "youtube": "https://www.youtube.com/@giraffentwins"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
