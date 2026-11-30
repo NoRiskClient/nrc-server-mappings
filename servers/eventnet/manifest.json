@@ -1,0 +1,13 @@
+{
+  "server-address": ["eventnet-play.de"],
+  "pretty-name": "EventNET-play.de",
+  "categorys": ["EVENTS", "STREAMER", "MINIGAMES"],
+  "socials": {
+    "website": "https://eventnet-play.de/",
+    "discord": "https://discord.eventnet-play.de/"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
