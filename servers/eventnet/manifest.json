@@ -1,12 +1,13 @@
 {
   "server-address": ["eventnet-play.de"],
   "pretty-name": "EventNET-play.de",
-  "categorys": ["EVENTS", "STREAMER", "MINIGAMES"],
+  "categorys": ["CUSTOM", "PVP", "MINIGAMES"],
   "socials": {
     "website": "https://eventnet-play.de/",
     "discord": "https://discord.eventnet-play.de/"
   },
+  "disabled-modules": ["HEALTH_INDICATORS", "ITEM_HIGHLIGHTER"],
   "assets": {
-    "icon": "./icon.png",
+    "icon": "./icon.png"
   }
 }
