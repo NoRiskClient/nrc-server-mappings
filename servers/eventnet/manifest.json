@@ -8,6 +8,5 @@
   },
   "assets": {
     "icon": "./icon.png",
-    "background": "./bg.png"
   }
 }
