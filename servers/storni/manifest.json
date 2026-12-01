@@ -1,0 +1,38 @@
+{
+  "server-address": [
+    "storni.eu",
+    "play.storni.eu",
+    "smp.storni.eu",
+    "citybuild.storni.eu",
+    "cb.storni.eu",
+    "minigames.storni.eu",
+    "lobby.storni.eu"
+  ],
+  "pretty-name": "Storni Network",
+  "categorys": ["SURVIVAL", "CITYBUILD", "MINIGAMES", "PVP"],
+  "gamemodes": {
+    "survival-smp": {
+      "name": "Survival SMP",
+      "versions": "1.8 - 26.3",
+      "description": "Survival-Welt mit Claims, Wirtschaft und Spielershops"
+    },
+    "citybuild": {
+      "name": "Citybuild",
+      "versions": "1.8 - 26.3",
+      "description": "Grundstücke, Bauen, Handel und eigene Projekte"
+    },
+    "minigames": {
+      "name": "Minigames",
+      "versions": "1.8 - 26.3",
+      "description": "FFA-Arenen, 1v1-Duelle, Party-Spiele und SkyWars"
+    }
+  },
+  "socials": {
+    "website": "https://storni.eu",
+    "discord": "https://discord.gg/hJsnUxzEtr"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
