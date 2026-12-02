@@ -1,0 +1,15 @@
+{
+  "server-address": [
+    "5.175.166.236:25565"
+  ],
+  "pretty-name": "RllyNetwork",
+  "categorys": [
+    "SURVIVAL",
+    "MINIGAMES",
+    "CITYBUILD"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
