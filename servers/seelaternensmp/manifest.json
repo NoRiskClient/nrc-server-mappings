@@ -1,0 +1,30 @@
+{
+  "server-address": [
+    "seelaternensmp.net",
+  ],
+  "pretty-name": "SeelaternenSMP.net",
+  "categorys": [
+    "SURVIVAL",
+    "ADVENTURE",
+    "BUILD",
+    "PVP",
+  ],
+  "gamemodes": {
+    "survival": {
+      "name": "SMP",
+      "versions": "26.3"
+    }
+  },
+  "socials": {
+    "youtube": "https://www.youtube.com/@cojo3000",
+    "twitch": "https://www.twitch.tv/cojo3000",
+    "instagram": "https://www.instagram.com/cojo3000",
+    "tiktok": "https://www.tiktok.com/@cojo3000_tv",
+    "x": "https://x.com/cojo3000_tv",
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": ["HEALTH_INDICATORS"]
+}
