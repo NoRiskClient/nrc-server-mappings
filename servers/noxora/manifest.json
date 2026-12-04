@@ -1,1 +1,30 @@
-
+{
+  "server-address": ["noxora.net", "noxora.de"],
+  "pretty-name": "NoxoraNET",
+  "categorys": ["PVP", "UHC"],
+  "gamemodes": {
+    "duels": {
+      "name": "Duels",
+      "versions": "1.21<*"
+    },
+    "meetups": {
+      "name": "Meetups",
+      "versions": "1.21<*"
+    },
+    "ffa": {
+      "name": "FFA",
+      "versions": "1.21<*"
+    }
+  },
+  "socials": {
+    "website": "https://www.noxora.net",
+    "store": "https://shop.noxora.net",
+    "x": "https://x.com/NoxoraNET",
+    "discord": "https://discord.gg/EjszGsFbfv",
+    "youtube": "https://www.youtube.com/@NoxoraNET"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
