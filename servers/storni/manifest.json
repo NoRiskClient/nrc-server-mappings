@@ -6,7 +6,11 @@
     "citybuild.storni.eu",
     "cb.storni.eu",
     "minigames.storni.eu",
-    "lobby.storni.eu"
+    "lobby.storni.eu",
+    "queue.storni.eu",
+    "stage.storni.eu",
+    "karaoke.storni.eu",
+    "rave.storni.eu"
   ],
   "pretty-name": "Storni Network",
   "categorys": ["SURVIVAL", "CITYBUILD", "MINIGAMES", "PVP"],
@@ -25,6 +29,11 @@
       "name": "Minigames",
       "versions": "1.8 - 26.3",
       "description": "FFA-Arenen, 1v1-Duelle, Party-Spiele und SkyWars"
+    },
+    "storni-stage": {
+      "name": "Storni Stage",
+      "versions": "1.8 - 26.3",
+      "description": "Live-Karaoke, DJ-Bühnen, Lichtshows und gemeinsame Musik-Events"
     }
   },
   "socials": {
