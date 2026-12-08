@@ -5,8 +5,8 @@
   "gamemodes": {
     "lobby": {
       "name": "Lobby",
-      "versions": "1.21",
-      "description": "Beste Lobby"
+      "versions": "26.3",
+      "description": "Lobby"
     }
   },
   "socials": {
