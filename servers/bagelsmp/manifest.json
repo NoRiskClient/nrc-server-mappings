@@ -1,0 +1,24 @@
+{
+  "server-address": ["bagelsmp.com", "bagelsmp.org", "baglesmp.com", "baglesmp.net"],
+  "pretty-name": "BagelSMP",
+  "categorys": ["SURVIVAL", "PVP"],
+  "gamemodes": {
+    "smp": {
+      "name": "SMP",
+      "versions": "1.21<*"
+    }
+  },
+  "socials": {
+    "website": "https://bagelsmp.com",
+    "store": "https://bagelsmp.com/store",
+    "youtube": "https://www.youtube.com/@BagelSMPServer",
+    "instagram": "https://instagram.com/BagelSMP",
+    "tiktok": "https://tiktok.com/@BagelSMP",
+    "x": "https://x.com/BagelSMP",
+    "discord": "https://discord.gg/bagelsmp"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
