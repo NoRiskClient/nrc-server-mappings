@@ -1,0 +1,18 @@
+{
+  "server-address": [
+    "zavomc.de"
+  ],
+  "pretty-name": "ZavoMC",
+  "categorys": [
+    "SURVIVAL",
+    "VANILLA"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "socials": {
+    "discord": "https://discord.gg/Hv7tStJkhN",
+    "tiktok": "https://www.tiktok.com/@zavomc.de"
+  }
+}
