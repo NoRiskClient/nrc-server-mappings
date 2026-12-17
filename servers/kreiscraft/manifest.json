@@ -1,8 +1,6 @@
 {
   "server-address": [
-    "kreiscraft.de",
-    "officeryoda.dev",
-    "kreiscraft.officeryoda.dev"
+    "kreiscraft.de"
   ],
   "pretty-name": "Kreiscraft",
   "categorys": ["SURVIVAL"],
