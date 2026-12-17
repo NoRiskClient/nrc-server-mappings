@@ -1,0 +1,29 @@
+{
+  "server-address": ["play.mizora.net", "mizora.net"],
+  "pretty-name": "Mizora",
+  "categorys": ["MINIGAMES", "PVP"],
+  "gamemodes": {
+    "duels": {
+      "versions": ["26.1", "26.2", "26.3"],
+      "name": "Duels"
+    },
+    "freefall": {
+      "versions": ["26.1", "26.2", "26.3"],
+      "name": "Freefall"
+    },
+    "events": {
+      "versions": ["26.1", "26.2", "26.3"],
+      "name": "Events"
+    }
+  },
+  "socials": {
+    "website": "https://mizora.net",
+    "tiktok": "https://www.tiktok.com/@mizora.net",
+    "x": "https://x.com/mizoranet",
+    "discord": "https://discord.gg/bbC227BGKb"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}

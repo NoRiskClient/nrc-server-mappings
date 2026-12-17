@@ -1,0 +1,16 @@
+{
+  "server-address": ["lostattack.de", "play.lostattack.de"],
+  "pretty-name": "LostAttack.de",
+  "categorys": ["SURVIVAL", "PVP"],
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "versions": "26.3",
+      "description": "Survival mit Clans, Kopfgeld-System, Events und Bosskämpfen."
+    }
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}

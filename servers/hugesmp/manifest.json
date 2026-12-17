@@ -1,0 +1,14 @@
+{
+  "server-address": ["hugesmp.net"],
+  "pretty-name": "HugeSMP",
+  "categorys": ["SURVIVAL", "MINIGAMES"],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "socials": {
+    "website": "https://www.hugesmp.net",
+    "store": "https://store.hugesmp.net",
+    "discord": "https://discord.gg/hugesmp"
+  }
+}

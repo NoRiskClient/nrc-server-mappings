@@ -1,0 +1,31 @@
+{
+  "server-address": [
+    "hanamismp.de",
+    "hanamismp.net",
+    "hanamismp.com"
+  ],
+  "pretty-name": "HanamiSMP",
+  "categorys": [
+    "PVP"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "gamemodes": {
+    "smp": {
+      "name": "SMP",
+      "versions": "1.21.4 - 26.3",
+      "description": "SMP Server"
+    }
+  },
+  "socials": {
+    "website": "https://hanamismp.de",
+    "store": "https://hanamismp.tebex.store/",
+    "discord": "https://discord.gg/cavefight",
+    "tiktok": "https://tiktok.com/@hanamismp"
+  },
+  "disabled-modules": [
+    "HEALTH_INDICATORS"
+  ]
+}

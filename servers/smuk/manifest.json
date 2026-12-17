@@ -1,0 +1,18 @@
+{
+  "server-address": [
+    "smuk-studios.de",
+    "play.smuk-studios.de",
+    "smuk-network.de"
+  ],
+  "pretty-name": "SMUK Network",
+  "categorys": ["MINIGAMES"],
+  "socials": {
+    "website": "https://smuk-studios.de",
+    "discord": "https://discord.gg/866wJ2aAKy"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": ["FREE_LOOK", "HEALTH_INDICATORS"]
+}

@@ -1,0 +1,21 @@
+{
+  "server-address": ["benjamy.de"],
+  "pretty-name": "benjamy Netzwerk",
+  "categorys": ["PVP", "KITPVP", "SURVIVAL", "VANILLA"],
+  "gamemodes": {
+    "pvp": {
+      "name": "PvP",
+      "versions": "1.8<*",
+      "description": "Kits, Duelle, Partys, FFA und Ranked"
+    },
+    "vanilla": {
+      "name": "Vanilla",
+      "versions": "1.8<*",
+      "description": "Survival mit Freunden"
+    }
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}

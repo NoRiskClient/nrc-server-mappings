@@ -83,8 +83,10 @@ jobs:
         if: github.event_name == 'pull_request_target' && steps.changed-folders.outputs.folders != ''
         id: validate-pr
         continue-on-error: true
+        env:
+          FOLDERS: ${{ steps.changed-folders.outputs.folders }}
         run: |
-          npm run validate-manifest -- --folders="${{ steps.changed-folders.outputs.folders }}" 2>&1 | tee validation-output.log
+          npm run validate-manifest -- --folders="$FOLDERS" 2>&1 | tee validation-output.log
           echo "exit_code=${PIPESTATUS[0]}" >> $GITHUB_OUTPUT
 
       - name: Validate image dimensions
