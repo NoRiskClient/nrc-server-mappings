@@ -1,4 +1,3 @@
-
 {
   "server-address": [
     "krakesmp.net"
@@ -10,12 +9,7 @@
   "gamemodes": {
     "survival": {
       "name": "Survival Economy",
-      "versions": [
-        "1.21.11",
-        "26.1",
-        "26.2",
-        "26.3"
-      ],
+      "versions": "1.21",
       "description": "Survival with economy, player shops and events"
     }
   },
