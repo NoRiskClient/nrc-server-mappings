@@ -1,0 +1,16 @@
+{
+  "server-address": ["5.83.134.18:26034"],
+  "pretty-name": "Minecraft SMP",
+  "categorys": ["SURVIVAL"],
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "versions": ["26.3"],
+      "description": "Survival-SMP mit Winter Season"
+    }
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
