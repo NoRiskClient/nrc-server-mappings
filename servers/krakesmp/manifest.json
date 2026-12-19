@@ -1,0 +1,28 @@
+{
+  "server-address": [
+    "krakesmp.net"
+  ],
+  "pretty-name": "KrakeSMP",
+  "categorys": [
+    "PVP",
+    "SURVIVAL",
+    "KITPVP",
+    "CUSTOM"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "versions": "ALL",
+      "description": "SMP Survival"
+    }
+  },
+  "socials": {
+    "website": "https://store.krakesmp.net/",
+    "store": "https://store.krakesmp.net/",
+    "discord": "https://discord.gg/ch5zwVV7Ad"
+  }
+}
