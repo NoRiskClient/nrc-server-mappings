@@ -2,8 +2,9 @@
 
 This repository provides server mappings for the NoRisk Client, allowing servers to have enhanced icons, banners, and metadata displayed in the client.
                     
-<img src="https://new27.krakesmp.net/logo.png" width="180" alt="Client Logo" style="display:block; margin:0 auto;">   
-
+<p align="center">
+  <img src="https://new27.krakesmp.net/logo.png" width="180" alt="Client Logo">
+</p>   
 ## What is this?
 
 - Supplies the NoRisk Client with improved server presentation: custom icons, banners, and descriptive metadata.
