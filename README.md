@@ -1,17 +1,49 @@
-# KrakeSMP server mappings
+# KrakeSMP – NoRisk Client Server Mapping
 
-This repository provides server mappings for the NoRisk Client, allowing servers to have enhanced icons, banners, and metadata displayed in the client.
-                    
 <p align="center">
-  <img src="https://new27.krakesmp.net/hero_logo.png" width="450" alt="Client Logo">
+  <img src="https://new27.krakesmp.net/hero_logo.png" width="450" alt="KrakeSMP Logo">
 </p>
 
-## What is this?
+<p align="center">
+  Official NoRisk Client server mapping for KrakeSMP.
+</p>
 
-- Supplies the NoRisk Client with improved server presentation: custom icons, banners, and descriptive metadata.
-- Ensures all server assets (icons, backgrounds) follow consistent conventions for best appearance in the client.
-- Contains scripts to validate and merge server manifests into a single distributable format for the client to consume.
+## About
 
-## Ingame looks
+This repository provides the official server mapping for KrakeSMP, bringing a customized visual experience to the NoRisk Client server list.
 
-![readme exmaple](docs/assets/readme_example.png)
+The integration enhances the default Minecraft server list with custom backgrounds, server icons, and additional metadata that reflect the unique identity of KrakeSMP.
+
+## Features
+
+- Custom server list background
+- Enhanced server icon and branding
+- Additional server information and metadata
+- Support for multiple Minecraft versions
+- Seamless NoRisk Client integration
+
+## In-Game Preview
+
+This is how KrakeSMP appears in the NoRisk Client server list:
+
+![KrakeSMP Server List Preview](docs/assets/readme_example.png)
+
+## Server Information
+
+| Information | Details |
+| --- | --- |
+| Server | KrakeSMP |
+| Server Address | `krakesmp.net` |
+| Game Mode | Survival Economy |
+| Versions | 1.21.11 – 26.3 |
+| Website | [krakesmp.net](https://krakesmp.net) |
+
+## About NoRisk Client
+
+NoRisk Client enhances the Minecraft experience with additional features, visual improvements, and custom server integrations.
+
+---
+
+<p align="center">
+  Made for the KrakeSMP community.
+</p>
