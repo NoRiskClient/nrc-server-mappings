@@ -4,7 +4,7 @@ This repository provides server mappings for the NoRisk Client, allowing servers
                     
 <p align="center">
   <img src="https://new27.krakesmp.net/hero_logo.png" width="450" alt="Client Logo">
-</p>   
+</p>
 ## What is this?
 
 - Supplies the NoRisk Client with improved server presentation: custom icons, banners, and descriptive metadata.
