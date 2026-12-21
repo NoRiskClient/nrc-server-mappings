@@ -1,5 +1,5 @@
 {
-  "server-address": ["vincentvanilla.net", "usa.vincentvanilla.net"],
+  "server-address": ["vincentvanilla.net"],
   "pretty-name": "VincentVanilla",
   "categorys": ["SURVIVAL", "PVP", "VANILLA"],
   "gamemodes": {
@@ -22,5 +22,6 @@
   "assets": {
     "icon": "./icon.png",
     "background": "./bg.png"
-  }
+  },
+  "disabled-modules": ["NO_FOG", "WAYPOINTS", "FREE_LOOK"]
 }
