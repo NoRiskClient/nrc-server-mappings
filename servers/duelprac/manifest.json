@@ -1,0 +1,17 @@
+{
+  "server-address": ["duelprac.net", "play.duelprac.net"],
+  "pretty-name": "DuelPrac",
+  "categorys": ["PVP", "KITPVP", "HG"],
+  "socials": {
+    "website": "https://www.duelprac.net",
+    "store": "https://shop.duelprac.net",
+    "youtube": "https://youtube.com/@DuelPrac",
+    "discord": "https://discord.gg/duelprac",
+    "tiktok": "https://tiktok.com/@duelprac.net"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": ["HEALTH_INDICATORS"]
+}
