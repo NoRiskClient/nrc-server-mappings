@@ -4,15 +4,15 @@
   "categorys": ["MINIGAMES", "PVP"],
   "gamemodes": {
     "duels": {
-      "versions": ["26.1", "26.2", "26.3"],
+      "versions": ["26.1", "26.2", "26.3", "26.4"],
       "name": "Duels"
     },
-    "freefall": {
-      "versions": ["26.1", "26.2", "26.3"],
-      "name": "Freefall"
+    "towerdefence": {
+      "versions": ["26.1", "26.2", "26.3", "26.4"],
+      "name": "Tower Defence"
     },
     "events": {
-      "versions": ["26.1", "26.2", "26.3"],
+      "versions": ["26.1", "26.2", "26.3", "26.4"],
       "name": "Events"
     }
   },
