@@ -1,0 +1,14 @@
+{
+  "server-address": [
+    "kreiscraft.de"
+  ],
+  "pretty-name": "Kreiscraft",
+  "categorys": ["SURVIVAL"],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "socials": {
+    "website": "https://kreiscraft.de"
+  }
+}
