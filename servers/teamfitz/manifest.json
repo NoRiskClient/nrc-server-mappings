@@ -1,0 +1,29 @@
+{
+  "server-address": ["team-fitz.de"],
+  "pretty-name": "Team Fitz",
+  "categorys": ["MINIGAMES", "PVP", "KITPVP"],
+  "gamemodes": {
+    "bedwars": { "name": "BedWars", "versions": ["26.3", "26.4"], "description": "Schützt euer Bett und zerstört die anderen" },
+    "skywars": { "name": "SkyWars", "versions": ["26.3", "26.4"], "description": "Plündere Truhen und überlebe als Letzter" },
+    "heroarena": { "name": "Hero Arena", "versions": ["26.3", "26.4"], "description": "Über 50 Kits mit eigenen Fähigkeiten, jeder gegen jeden" },
+    "partygames": { "name": "Party Games", "versions": ["26.3", "26.4"], "description": "Viele kleine Spiele hintereinander, einsteigen geht jederzeit" },
+    "saeulensturm": { "name": "Säulensturm", "versions": ["26.3", "26.4"], "description": "Jeder auf seiner Säule, alle fünf Sekunden ein zufälliger Gegenstand" },
+    "shadowhunt": { "name": "Shadow Hunt", "versions": ["26.3", "26.4"], "description": "Finde die Schatten, bevor sie dich finden" },
+    "1v1": { "name": "1v1", "versions": ["26.3", "26.4"], "description": "Ein Gegner, ein Kit, dein Rang" },
+    "jumpleague": { "name": "Jump League", "versions": ["26.3", "26.4"], "description": "Eigene Sprungbahn, Truhen sammeln, dann Kampf mit drei Leben" },
+    "survivalgames": { "name": "Survival Games", "versions": ["26.3", "26.4"], "description": "Finde Waffen und überlebe als Letzter" },
+    "beaconclash": { "name": "Beacon Clash", "versions": ["26.3", "26.4"], "description": "Zerstört die Beacons der Gegner" },
+    "federfight": { "name": "Feder Fight", "versions": ["26.3", "26.4"], "description": "Stoß die anderen mit der Feder von der Map" },
+    "getdown": { "name": "GetDown", "versions": ["26.3", "26.4"], "description": "Schächte hinunter, Coins sammeln, einkaufen, kämpfen" },
+    "cookietower": { "name": "Cookie Tower", "versions": ["26.3", "26.4"], "description": "Sammelt Kekse und füllt euren Turm" },
+    "baubattle": { "name": "Bau-Battle", "versions": ["26.3", "26.4"], "description": "Ein Thema, sieben Minuten bauen, dann Noten geben" }
+  },
+  "socials": {
+    "store": "https://team-fitz.tebex.store",
+    "discord": "https://discord.com/invite/5XvNPr8nfX"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
