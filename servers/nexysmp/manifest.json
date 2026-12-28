@@ -1,0 +1,9 @@
+{
+  "server-address": ["nexysmp.net"],
+  "pretty-name": "NexySMP",
+  "categorys": ["SURVIVAL", "PVP"],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
