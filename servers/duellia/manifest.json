@@ -1,0 +1,82 @@
+{
+  "server-address": [
+    "duellia.de",
+    "play.duellia.de"
+  ],
+  "pretty-name": "Duellia",
+  "categorys": [
+    "PVP",
+    "MINIGAMES"
+  ],
+  "gamemodes": {
+    "duels": {
+      "versions": "1.21.11+",
+      "name": "Duels",
+      "description": "Faire 1v1-Duelle ohne Pay2Win: Kit wählen, Gegner finden, kämpfen."
+    },
+    "maceroulette": {
+      "versions": "1.21.11+",
+      "name": "Mace Roulette",
+      "description": "Bis zu 25 Spieler auf einer Plattform im Void: Der Mace dreht sich wie ein Glücksrad, auf wen er zeigt, der ist dran."
+    },
+    "turmchaos": {
+      "versions": "1.21.11+",
+      "name": "Turmchaos",
+      "description": "Jeder auf seiner Säule über dem Abgrund, alle paar Sekunden ein Zufallsitem. Wer fällt, ist raus."
+    },
+    "prophunt": {
+      "versions": "1.21.11+",
+      "name": "Prop Hunt",
+      "description": "Verwandle dich in Deko und versteck dich. Wirst du gefunden, suchst du mit."
+    },
+    "eisschollen": {
+      "versions": "1.21.11+",
+      "name": "Eisschollen",
+      "description": "Schmelzende Eisschollen auf einem See: Schubs die anderen mit Schneebällen und Fischen ins Wasser."
+    },
+    "lawine": {
+      "versions": "1.21.11+",
+      "name": "Lawine",
+      "description": "Ein jede Runde neuer Schneeberg, unten donnert die Lawine los: Klettern, schubsen, und wer zuerst die Gipfelglocke läutet, gewinnt."
+    },
+    "speeduhc": {
+      "versions": "1.21.11+",
+      "name": "Speed UHC",
+      "description": "5 Minuten farmen, dann PvP. Keine Regeneration, nur Goldäpfel."
+    },
+    "bordalarm": {
+      "versions": "1.21.11+",
+      "name": "Bordalarm",
+      "description": "Repariert gemeinsam das Schiff, bevor die Imposter die Crew fressen."
+    },
+    "wanted": {
+      "versions": "1.21.11+",
+      "name": "Wanted",
+      "description": "Banditen sehen in der Westernstadt aus wie Bürger und erledigen heimlich ihre Aufträge. Der Sheriff hat 6 Kugeln und muss sie entlarven."
+    },
+    "wardenhunt": {
+      "versions": "1.21.11+",
+      "name": "WardenHunt",
+      "description": "Ein Spieler ist der Warden und sieht nichts, hört aber jeden Schritt. Die anderen schleichen und überleben 4 Minuten."
+    },
+    "staffelbau": {
+      "versions": "1.21.11+",
+      "name": "Staffelbau",
+      "description": "Stille Post mit Parkours: Jeder baut ein Stück an den Parkour des anderen und muss es selbst schaffen."
+    },
+    "buildguesser": {
+      "versions": "1.21.11+",
+      "name": "Buildguesser",
+      "description": "Einer baut ein Wort, alle anderen raten im Chat. Jeder ist einmal Builder."
+    }
+  },
+  "socials": {
+    "website": "https://duellia.de",
+    "store": "https://duellia.de/shop/",
+    "discord": "https://discord.gg/duellia"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
