@@ -1,0 +1,20 @@
+{
+  "server-address": ["playmchg.com"],
+  "pretty-name": "MCHG Hardcore Games",
+  "categorys": ["HG", "PVP", "KITPVP"],
+  "gamemodes": {
+    "hardcore-games": {
+      "name": "Hardcore Games",
+      "versions": "1.8.9",
+      "description": "Small fan remake of the 2013 Hardcore Games. 70 kits, soup, last one alive wins. All free."
+    }
+  },
+  "socials": {
+    "website": "https://playmchg.com",
+    "discord": "https://discord.gg/BZutvuEgWj"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
