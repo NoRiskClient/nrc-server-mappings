@@ -1,0 +1,61 @@
+{
+  "server-address": ["dismissed-leipzig.tun.ply.gg"],
+  "pretty-name": "Minispiele",
+  "categorys": ["MINIGAMES", "PVP", "KITPVP", "BUILD"],
+  "gamemodes": {
+    "luckytowers": {
+      "name": "LuckyTowers",
+      "versions": "26.3",
+      "description": "Jeder steht auf einem Turm und bekommt alle paar Sekunden etwas Zufälliges. Wer zuletzt noch steht, gewinnt."
+    },
+    "duell": {
+      "name": "Duell",
+      "versions": "26.3",
+      "description": "Der letzte Überlebende gewinnt, mit wechselnder Ausrüstung."
+    },
+    "sumo": {
+      "name": "Sumo",
+      "versions": "26.3",
+      "description": "Stoß alle anderen von der Plattform, die immer kleiner wird."
+    },
+    "spleef": {
+      "name": "Spleef",
+      "versions": "26.3",
+      "description": "Grab den Schnee unter deinen Gegnern weg."
+    },
+    "tnt-lauf": {
+      "name": "TNT-Lauf",
+      "versions": "26.3",
+      "description": "Bleib in Bewegung, der Boden verschwindet unter dir."
+    },
+    "wettrennen": {
+      "name": "Wettrennen",
+      "versions": "26.3",
+      "description": "Wer zuerst im Ziel ist, gewinnt."
+    },
+    "koop-wellen": {
+      "name": "Koop-Wellen",
+      "versions": "26.3",
+      "description": "Übersteht zusammen 10 Wellen von Gegnern."
+    },
+    "teamwork": {
+      "name": "Teamwork",
+      "versions": "26.3",
+      "description": "Öffnet euch gegenseitig den Weg und bringt alle ins Ziel."
+    },
+    "training": {
+      "name": "Training",
+      "versions": "26.3",
+      "description": "MLG, Jump and Run, Brückenbau, Bogen und PVP-Wellen zum Üben."
+    },
+    "bauwelt": {
+      "name": "Bauwelt",
+      "versions": "26.3",
+      "description": "Frei bauen in drei Welten, geschützt vor anderen Spielern."
+    }
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
