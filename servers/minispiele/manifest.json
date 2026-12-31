@@ -1,6 +1,6 @@
 {
   "server-address": ["dismissed-leipzig.tun.ply.gg"],
-  "pretty-name": "Minispiele",
+  "pretty-name": "Pixelpark",
   "categorys": ["MINIGAMES", "PVP", "KITPVP", "BUILD"],
   "gamemodes": {
     "luckytowers": {
