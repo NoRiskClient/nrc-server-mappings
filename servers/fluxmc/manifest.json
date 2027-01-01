@@ -1,0 +1,24 @@
+{
+  "server-address": [
+    "fluxmc.zorby.de"
+  ],
+  "pretty-name": "Fluxmc",
+  "categorys": [
+    "CITYBUILD",
+    "SURVIVAL",
+    "BUILD"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "socials": {
+    "discord": "https://discord.gg/XzmfvZEq23"
+  },
+  "disabled-modules": [
+    "FOV_CHANGER",
+    "HEALTH_INDICATORS",
+    "AUTOTEXT",
+    "ITEM_MODEL"
+  ]
+}
