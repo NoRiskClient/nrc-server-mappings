@@ -1,0 +1,29 @@
+{
+  "server-address": ["hazevanilla.de"],
+  "pretty-name": "HazeVanilla",
+  "categorys": ["PVP", "SURVIVAL"],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "gamemodes": {
+    "smp": {
+      "name": "SMP",
+      "versions": "ALL",
+      "description": "Smp serer /gems /spawn /kits"
+    }
+  },
+  "socials": {
+    "store": "https://store.hazevanilla.de",
+    "discord": "https://dc.hazevanilla.de"
+  },
+  "disabled-modules": [
+    "NO_FOG",
+    "PACK_TWEAKS",
+    "ITEM_MODEL",
+    "AUTO_TEXT",
+    "TNT_TIMER",
+    "WEATHER_CHANGER",
+    "TIME_CHANGER"
+  ]
+}
