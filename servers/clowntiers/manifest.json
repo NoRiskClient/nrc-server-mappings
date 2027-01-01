@@ -1,0 +1,9 @@
+{
+  "server-address": ["clowntiers.eu"],
+  "pretty-name": "ClownTiers",
+  "categorys": ["PVP"],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
