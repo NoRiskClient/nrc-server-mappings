@@ -1,0 +1,21 @@
+{
+  "server-address": ["mivalu.net"],
+  "pretty-name": "Mivalu",
+  "categorys": ["SURVIVAL", "PVP", "CUSTOM"],
+  "gamemodes": {
+    "smp": {
+      "name": "SMP",
+      "versions": "1.21<*",
+      "description": "SMP with clans, duels, crates, player market and voice chat"
+    }
+  },
+  "socials": {
+    "website": "https://mivalu.net/",
+    "discord": "https://discord.gg/mivalu"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": ["Scoreboard"]
+}
