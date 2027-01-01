@@ -1,0 +1,27 @@
+{
+  "server-address": ["vincentvanilla.net"],
+  "pretty-name": "VincentVanilla",
+  "categorys": ["SURVIVAL", "PVP", "VANILLA"],
+  "gamemodes": {
+    "smp": {
+      "name": "Survival SMP",
+      "versions": "1.21.11<*",
+      "description": "Survival SMP with EU and US regions, a player-run economy, auction house, teams and daily quests"
+    },
+    "duels": {
+      "name": "Duels",
+      "versions": "1.21.11<*",
+      "description": "Ranked 1v1 and 2v2 duels with ELO and leaderboards"
+    }
+  },
+  "socials": {
+    "website": "https://www.vincentvanilla.net",
+    "store": "https://store.vincentvanilla.net",
+    "discord": "https://discord.gg/vincentvanilla"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "disabled-modules": ["NO_FOG", "WAYPOINTS", "FREE_LOOK"]
+}
