@@ -1,0 +1,24 @@
+{
+  "server-address": [
+    "plaxia.net",
+    "be.plaxia.net",
+    "java.plaxia.net"
+  ],
+  "pretty-name": "PLAXIA Network",
+  "categorys": [
+    "CITYBUILD"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "socials": {
+    "website": "https://plaxia.net",
+    "store": "https://shop.plaxia.net",
+    "discord": "https://discord.gg/plaxianetwork",
+    "youtube": "https://youtube.com/@plaxianetwork",
+    "x": "https://x.com/plaxianetwork",
+    "instagram": "https://instagram.com/plaxianetwork",
+    "tiktok": "https://tiktok.com/@plaxianetwork"
+  }
+}
